@@ -1,0 +1,58 @@
+{
+  "brand": "ResumeNFT",
+  "nav": {
+    "home": "Home",
+    "create": "Create Resume",
+    "nfts": "My NFTs"
+  },
+  "hero": {
+    "headline": "Own Your Resume on the Blockchain",
+    "sub": "Mint your professional story as a decentralized, verifiable NFT.",
+    "connect": "Connect Wallet",
+    "builder": "Go to Builder",
+    "mint": "Create Resume NFT"
+  },
+  "dashboard": {
+    "title": "My Resume NFTs",
+    "empty": "No NFTs found. Mint your first resume!",
+    "connectPrompt": "Connect your wallet to see your NFTs.",
+    "viewOpenSea": "View on OpenSea"
+  },
+  "builder": {
+    "title": "Create Your Resume",
+    "steps": [
+      "Personal",
+      "Education",
+      "Experience",
+      "Skills",
+      "Projects",
+      "Preview"
+    ],
+    "stepLabel": "Step",
+    "fullName": "Full Name",
+    "yourName": "Your Name",
+    "profilePhoto": "Profile Photo",
+    "education": "Education",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "school": "School",
+    "degree": "Degree",
+    "year": "Year",
+    "company": "Company",
+    "role": "Role",
+    "duration": "Duration",
+    "titleField": "Title",
+    "description": "Description",
+    "link": "Link",
+    "addEducation": "Add Education",
+    "addExperience": "Add Experience",
+    "addProject": "Add Project",
+    "add": "Add",
+    "addSkillPlaceholder": "Add skill...",
+    "at": "at",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Save"
+  }
+}

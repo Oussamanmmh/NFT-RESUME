@@ -1,0 +1,58 @@
+{
+  "brand": "ResumeNFT",
+  "nav": {
+    "home": "Inicio",
+    "create": "Crear Currículum",
+    "nfts": "Mis NFTs"
+  },
+  "hero": {
+    "headline": "Posee tu currículum en la blockchain",
+    "sub": "Acuña tu historia profesional como un NFT descentralizado y verificable.",
+    "connect": "Conectar Wallet",
+    "builder": "Ir al Creador",
+    "mint": "Crear Currículum NFT"
+  },
+  "dashboard": {
+    "title": "Mis NFTs de Currículum",
+    "empty": "No se encontraron NFTs. ¡Acuña tu primer currículum!",
+    "connectPrompt": "Conecta tu wallet para ver tus NFTs.",
+    "viewOpenSea": "Ver en OpenSea"
+  },
+  "builder": {
+    "title": "Crea tu currículum",
+    "steps": [
+      "Personal",
+      "Educación",
+      "Experiencia",
+      "Habilidades",
+      "Proyectos",
+      "Vista previa"
+    ],
+    "stepLabel": "Paso",
+    "fullName": "Nombre completo",
+    "yourName": "Tu nombre",
+    "profilePhoto": "Foto de perfil",
+    "education": "Educación",
+    "experience": "Experiencia",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "school": "Institución",
+    "degree": "Título",
+    "year": "Año",
+    "company": "Empresa",
+    "role": "Cargo",
+    "duration": "Duración",
+    "titleField": "Título",
+    "description": "Descripción",
+    "link": "Enlace",
+    "addEducation": "Agregar Educación",
+    "addExperience": "Agregar Experiencia",
+    "addProject": "Agregar Proyecto",
+    "add": "Agregar",
+    "addSkillPlaceholder": "Añadir habilidad...",
+    "at": "en",
+    "next": "Siguiente",
+    "back": "Atrás",
+    "submit": "Guardar"
+  }
+}
