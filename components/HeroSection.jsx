@@ -53,13 +53,12 @@ export default function HeroSection() {
   const marqueeItems = [...logoDefs, ...logoDefs, ...logoDefs];
 
   return (
-    <section className="w-full flex flex-col items-center justify-center min-h-screen px-4 relative overflow-hidden">
+    <section className="w-full gap-10 flex flex-col items-center justify-center min-h-screen  relative overflow-hidden pt-10">
       {/* Clean background */}
-      <div className="absolute inset-0 bg-white dark:bg-gray-900"></div>
       
       {/* Subtle floating elements */}
       <motion.div 
-        className="absolute top-20 left-10 w-32 h-32 bg-blue-500/10 dark:bg-blue-400/10 rounded-full filter blur-3xl"
+        className="absolute top-20 w-full h-32 bg-blue-500/10 dark:bg-blue-400/10 rounded-full filter blur-3xl "
         animate={{ 
           y: [0, -20, 0],
           x: [0, 10, 0],
@@ -186,7 +185,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.8 }}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto"
+          className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto mt-10"
         >
           <div className="flex flex-col items-center text-center p-6 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-sm">
             <div className="w-16 h-16 bg-blue-100 dark:bg-blue-900/50 rounded-2xl flex items-center justify-center mb-4">

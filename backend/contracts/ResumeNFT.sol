@@ -8,13 +8,12 @@ import {Strings} from "@openzeppelin/contracts/utils/Strings.sol";
 
 /**
  * @title ResumeNFT
- * @notice An ERC721 contract allowing users to mint a single on-chain (or IPFS) metadata resume NFT.
  */
 contract ResumeNFT is ERC721URIStorage, Ownable {
     using Strings for uint256;
 
     uint256 public nextTokenId = 1;
-    uint256 public maxPerWallet = 1;
+    uint256 public maxPerWallet = 0;
     string public contractMetadataURI;
 
     mapping(address => uint256) public minted;
@@ -43,7 +42,10 @@ contract ResumeNFT is ERC721URIStorage, Ownable {
         string memory tokenURI_
     ) external returns (uint256 tokenId) {
         require(bytes(tokenURI_).length > 0, "EmptyURI");
-        require(minted[msg.sender] < maxPerWallet, "WalletLimit");
+        require(
+            maxPerWallet == 0 || minted[msg.sender] < maxPerWallet,
+            "WalletLimit"
+        );
         tokenId = nextTokenId++;
         minted[msg.sender] += 1;
         _safeMint(msg.sender, tokenId);
@@ -52,7 +54,6 @@ contract ResumeNFT is ERC721URIStorage, Ownable {
     }
 
     function setMaxPerWallet(uint256 newMax) external onlyOwner {
-        require(newMax > 0, "ZeroMax");
         maxPerWallet = newMax;
         emit MaxPerWalletUpdated(newMax);
     }
@@ -62,9 +63,6 @@ contract ResumeNFT is ERC721URIStorage, Ownable {
         emit ContractMetadataURISet(newURI);
     }
 
-    /**
-     * @notice OpenSea / marketplaces contract-level metadata endpoint convention.
-     */
     function contractURI() external view returns (string memory) {
         return contractMetadataURI;
     }

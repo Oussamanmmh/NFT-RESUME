@@ -10,8 +10,6 @@ export default function Footer() {
 
   return (
     <footer className="w-full mt-16 border-t border-gray-200 dark:border-gray-800 bg-white/70 dark:bg-gray-900/70 backdrop-blur">
-      {/* Accent gradient line */}
-      <div className="h-1 w-full bg-gradient-to-r from-indigo-500 via-fuchsia-500 to-amber-400" />
 
       <div className="max-w-7xl mx-auto px-6 sm:px-8 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
         {/* Brand */}
@@ -31,7 +29,7 @@ export default function Footer() {
             <a href="#" aria-label="Twitter" className="hover:text-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/40 rounded-md transition-colors">
               <FaTwitter className="h-5 w-5 sm:h-6 sm:w-6" />
             </a>
-            <a href="#" aria-label="GitHub" className="hover:text-gray-900 dark:hover:text-white focus:outline-none focus:ring-2 focus:ring-gray-500/30 rounded-md transition-colors">
+            <a href="https://github.com/Oussamanmmh/NFT-RESUME" aria-label="GitHub" className="hover:text-gray-900 dark:hover:text-white focus:outline-none focus:ring-2 focus:ring-gray-500/30 rounded-md transition-colors">
               <FaGithub className="h-5 w-5 sm:h-6 sm:w-6" />
             </a>
             <a href="#" aria-label="Discord" className="hover:text-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 rounded-md transition-colors">

@@ -96,7 +96,7 @@ export default function MintResume() {
     }
   });
 
-  const overLimit = (maxPerWallet && Number(maxPerWallet) > 0 && mintedCount !== undefined)
+  const overLimit = (typeof maxPerWallet !== 'undefined' && Number(maxPerWallet) > 0 && mintedCount !== undefined)
     ? Number(mintedCount || 0) >= Number(maxPerWallet)
     : false;
   const wrongNetwork = CHAIN_ID && chainId && CHAIN_ID !== chainId;
@@ -158,7 +158,7 @@ export default function MintResume() {
         {wrongNetwork ? 'Wrong Network' : overLimit ? 'Limit Reached' : isWriting || isConfirming ? 'Minting...' : isConfirmed ? 'Minted!' : 'Mint Resume NFT'}
       </button>
       <div className="text-sm text-gray-500 dark:text-gray-400 space-y-1">
-        {(typeof mintedCount !== 'undefined') && (typeof maxPerWallet !== 'undefined') && (
+        {(typeof mintedCount !== 'undefined') && (typeof maxPerWallet !== 'undefined') && Number(maxPerWallet) > 0 && (
           <p>Minted: {Number(mintedCount)} / {Number(maxPerWallet)}</p>
         )}
         {txHash && (
