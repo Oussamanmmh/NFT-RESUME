@@ -1,0 +1,23 @@
+# Exclude backend Hardhat project from Vercel deployment (kept in GitHub repo)
+backend/
+
+# (Optional) If you ever copy build artifacts outside backend, you can ignore them too
+**/artifacts/
+**/cache/
+**/typechain-types/
+
+# Keep the ABI folder because frontend imports from /abi
+!abi/
+
+# Tests and local scripts not needed in the deployed Next.js app
+**/test/
+**/scripts/
+**/deploy/
+
+# Ignore local environment / examples
+.env*
+!/.env.example
+!/backend/.env.example
+
+# Node modules inside backend (frontend root node_modules still needed for build)
+backend/node_modules/
